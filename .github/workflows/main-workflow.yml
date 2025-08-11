@@ -1,0 +1,10 @@
+name: Test Composite action
+on: [push, workflow_dispatch]
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: code checkout
+        uses: actions/checkout@v4
+      - name: composite action
+        uses: ./.github/actions/composite
